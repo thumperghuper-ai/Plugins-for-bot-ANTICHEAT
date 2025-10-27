@@ -1,0 +1,10 @@
+# Exclude this folder from the repository
+AmongSusTracker/
+
+# Build outputs and IDE artifacts
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+*.zip
